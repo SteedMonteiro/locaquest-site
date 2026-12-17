@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>LocaQuest — Turn Anywhere Into a Quest | StudioLabs</title>
+  <meta name="description" content="LocaQuest turns your room, home, or walk into an offline-first 3D/AR voxel adventure with Milo, 14+ mini-games, 8 early-learning games, local multiplayer, and on-device AI quest creation.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon" src="assets/icon.png" alt="" width="36" height="36">
+        <span>LocaQuest</span>
+      </a>
+
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Primary navigation">
+          <ul>
+            <li><a href="#features" data-lang="en">Features</a><a href="#features" data-lang="fr" lang="fr">Fonctionnalités</a></li>
+            <li><a href="#pro" data-lang="en">Pro</a><a href="#pro" data-lang="fr" lang="fr">Pro</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#support" data-lang="en">Support</a><a href="#support" data-lang="fr" lang="fr">Support</a></li>
+            <li><a href="privacy.html" data-lang="en">Privacy</a><a href="privacy.html" data-lang="fr" lang="fr">Confidentialité</a></li>
+            <li><a href="terms.html" data-lang="en">Terms</a><a href="terms.html" data-lang="fr" lang="fr">Conditions</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="fr" aria-pressed="false">FR</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow" data-lang="en">Offline-First 3D &amp; AR Voxel Adventure · Zero Ads</p>
+          <p class="eyebrow" data-lang="fr" lang="fr">Aventure Voxel 3D &amp; RA Hors Ligne · Sans Publicité</p>
+
+          <h1 data-lang="en">Turn anywhere into a quest.</h1>
+          <h1 data-lang="fr" lang="fr">Transformez chaque lieu en quête.</h1>
+
+          <p class="hero-lead" data-lang="en">
+            LocaQuest transforms your room, home, or neighborhood walk into a living 3D and augmented-reality voxel adventure. Explore with Milo, play 14+ mini-games and 8 early-learning challenges, team up in local multiplayer, or craft new quests with the offline AI creator.
+          </p>
+          <p class="hero-lead" data-lang="fr" lang="fr">
+            LocaQuest transforme votre chambre, votre maison ou votre promenade en une aventure voxel 3D et réalité augmentée. Explorez avec Milo, jouez à plus de 14 mini-jeux et 8 jeux d’éveil, partagez des parties en multijoueur local ou créez des quêtes grâce au générateur IA hors ligne.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#support" data-lang="en">Get Support</a>
+            <a class="btn btn-primary" href="#support" data-lang="fr" lang="fr">Contacter le support</a>
+            <a class="btn btn-secondary" href="privacy.html" data-lang="en">Privacy Policy</a>
+            <a class="btn btn-secondary" href="privacy.html" data-lang="fr" lang="fr">Confidentialité</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="App overview">
+          <div class="hero-card-top">
+            <img class="hero-app-icon" src="assets/icon.png" alt="LocaQuest app icon" width="72" height="72" fetchpriority="high">
+            <div>
+              <h2>LocaQuest</h2>
+              <p class="price-note" data-lang="en">By StudioLabs · iOS &amp; Android</p>
+              <p class="price-note" data-lang="fr" lang="fr">Par StudioLabs · iOS &amp; Android</p>
+            </div>
+          </div>
+
+          <ul class="badge-list" data-lang="en">
+            <li class="badge">3D &amp; AR Voxel Worlds</li>
+            <li class="badge">Milo Companion</li>
+            <li class="badge">14+ Mini-Games</li>
+            <li class="badge">8 Early-Learning Games</li>
+            <li class="badge">Local Multiplayer</li>
+            <li class="badge">Offline AI Creator</li>
+            <li class="badge">No Ads · No Account</li>
+          </ul>
+          <ul class="badge-list" data-lang="fr" lang="fr">
+            <li class="badge">Mondes Voxel 3D &amp; RA</li>
+            <li class="badge">Compagnon Milo</li>
+            <li class="badge">14+ Mini-Jeux</li>
+            <li class="badge">8 Jeux d’Éveil</li>
+            <li class="badge">Multijoueur Local</li>
+            <li class="badge">Créateur IA Hors Ligne</li>
+            <li class="badge">Sans Pub · Sans Compte</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head" data-lang="en">
+          <h2>Built for playful, private real-world discovery</h2>
+          <p>Every quest, mini-game, and companion cue runs right on your device—with non-AR fallback play whenever you prefer.</p>
+        </div>
+        <div class="section-head" data-lang="fr" lang="fr">
+          <h2>Pensé pour l’exploration ludique et privée</h2>
+          <p>Chaque quête, mini-jeu et dialogue du compagnon fonctionne directement sur votre appareil, avec un mode alternatif sans RA à tout moment.</p>
+        </div>
+
+        <div class="card-grid" data-lang="en">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🧊</div>
+            <h3>3D &amp; AR Voxel Quests</h3>
+            <p>Hunt for voxel artifacts, follow the proximity radar, and place interactive 3D worlds in your room, home, or outdoors—with a full 3D fallback mode if AR or GPS is off.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🐾</div>
+            <h3>Milo Companion</h3>
+            <p>Milo guides young explorers and families with spoken narration, helpful hints, and playful encouragement powered by on-device voice models and system speech fallback.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🎮</div>
+            <h3>14+ Mini-Games</h3>
+            <p>Action, puzzle, craft, and timing challenges embedded directly inside quests—keep every treasure hunt fresh from start to finish.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🌱</div>
+            <h3>8 Early-Learning Games</h3>
+            <p>Kid-friendly educational challenges covering counting, shapes, colors, letters, memory, and spatial logic alongside Milo’s coaching.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">📡</div>
+            <h3>Local Multiplayer &amp; QR Sharing</h3>
+            <p>Play side-by-side using Bluetooth and Local Network discovery, or share custom adventures instantly by scanning a local QR code—no servers required.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">✨</div>
+            <h3>Offline AI Quest Creator</h3>
+            <p>Choose your players, play area, mood, and duration. The built-in on-device story engine generates custom quests privately without uploading your prompts.</p>
+          </article>
+        </div>
+
+        <div class="card-grid" data-lang="fr" lang="fr">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🧊</div>
+            <h3>Quêtes Voxel 3D &amp; RA</h3>
+            <p>Partez à la recherche d’artefacts voxel, suivez le radar de proximité et explorez en réalité augmentée dans une pièce, à la maison ou en extérieur, avec un mode 3D sans RA toujours disponible.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🐾</div>
+            <h3>Compagnon Milo</h3>
+            <p>Milo accompagne les joueurs avec une narration vocale, des indices adaptés et des encouragements bienveillants grâce aux voix locales sur l’appareil.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🎮</div>
+            <h3>Plus de 14 Mini-Jeux</h3>
+            <p>Défis d’adresse, énigmes, construction et réflexes intégrés au cœur des quêtes pour varier chaque expédition.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🌱</div>
+            <h3>8 Jeux d’Éveil</h3>
+            <p>Mini-jeux éducatifs conçus pour les plus jeunes : chiffres, lettres, formes, couleurs, mémoire et logique spatiale avec le soutien de Milo.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">📡</div>
+            <h3>Multijoueur Local &amp; Partage QR</h3>
+            <p>Jouez ensemble à proximité via Bluetooth et le réseau local, ou partagez une quête sur mesure par simple scan de QR code, sans serveur externe.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">✨</div>
+            <h3>Créateur de Quêtes IA Hors Ligne</h3>
+            <p>Indiquez les joueurs, le lieu, l’ambiance et la durée : le moteur narratif embarqué crée votre aventure directement sur votre appareil.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pro" class="section">
+      <div class="container">
+        <div class="section-head" data-lang="en">
+          <h2>LocaQuest Pro</h2>
+          <p>Start playing for free with ready-made quests and daily AI missions, or upgrade to LocaQuest Pro via Apple App Store or Google Play.</p>
+        </div>
+        <div class="section-head" data-lang="fr" lang="fr">
+          <h2>LocaQuest Pro</h2>
+          <p>Jouez gratuitement dès le départ avec les quêtes incluses et des missions IA quotidiennes, ou passez à LocaQuest Pro via l’App Store ou Google Play.</p>
+        </div>
+
+        <div class="pricing-grid" data-lang="en">
+          <article class="price-card featured">
+            <span class="badge">Best Value · 7-Day Free Trial</span>
+            <h3>LocaQuest Pro Yearly</h3>
+            <p class="price-tag">€34.99 / year</p>
+            <p class="price-note">Includes a 7-day free trial for eligible accounts, then renews annually unless canceled at least 24 hours before renewal.</p>
+          </article>
+
+          <article class="price-card">
+            <span class="badge">Flexible</span>
+            <h3>LocaQuest Pro Monthly</h3>
+            <p class="price-tag">€6.99 / month</p>
+            <p class="price-note">Auto-renewable monthly subscription. Cancel anytime in your Apple ID or Google Play subscription settings.</p>
+          </article>
+
+          <article class="price-card">
+            <span class="badge">One-Time Purchase</span>
+            <h3>Founder Lifetime</h3>
+            <p class="price-tag">€59.99</p>
+            <p class="price-note">Single one-time payment—no recurring billing. Permanently unlocks all LocaQuest Pro features on your store account.</p>
+          </article>
+        </div>
+
+        <div class="pricing-grid" data-lang="fr" lang="fr">
+          <article class="price-card featured">
+            <span class="badge">Meilleure offre · Essai gratuit 7 jours</span>
+            <h3>LocaQuest Pro Annuel</h3>
+            <p class="price-tag">34,99 € / an</p>
+            <p class="price-note">Inclut 7 jours d’essai gratuit pour les comptes éligibles, puis renouvellement annuel sauf résiliation au moins 24 h avant l’échéance.</p>
+          </article>
+
+          <article class="price-card">
+            <span class="badge">Sans engagement</span>
+            <h3>LocaQuest Pro Mensuel</h3>
+            <p class="price-tag">6,99 € / mois</p>
+            <p class="price-note">Abonnement mensuel à renouvellement automatique, résiliable à tout moment depuis votre compte Apple ID ou Google Play.</p>
+          </article>
+
+          <article class="price-card">
+            <span class="badge">Paiement unique</span>
+            <h3>Fondateur à vie</h3>
+            <p class="price-tag">59,99 €</p>
+            <p class="price-note">Achat unique sans abonnement. Débloque durablement toutes les fonctionnalités LocaQuest Pro sur votre compte store.</p>
+          </article>
+        </div>
+
+        <div class="pro-perks" data-lang="en">
+          <h3>Included in LocaQuest Pro</h3>
+          <ul>
+            <li>Unlimited progressive AI missions every day</li>
+            <li>Mega Blueprints (Royal Castle, Party Arena, Sky Ship)</li>
+            <li>Competitive local multiplayer modes (Diamond Race &amp; Build Battle)</li>
+            <li>All hero gear &amp; cosmetics + 2x BlocCoins from missions</li>
+            <li>Longer, replayable custom quests</li>
+          </ul>
+          <p class="price-note" style="margin-block-start: 0.75rem;">
+            See <a href="terms.html#subscriptions">Subscription Terms &amp; Billing Details</a> for full renewal, cancellation, and refund rules.
+          </p>
+        </div>
+
+        <div class="pro-perks" data-lang="fr" lang="fr">
+          <h3>Inclus dans LocaQuest Pro</h3>
+          <ul>
+            <li>Missions IA progressives illimitées chaque jour</li>
+            <li>Méga-Plans royaux (Château, Arène Multi, Vaisseau Ciel)</li>
+            <li>Modes multijoueur compétitifs (Course Diamants &amp; Défi Chrono)</li>
+            <li>Tous les accessoires du héros + 2x BlocCoins en mission</li>
+            <li>Quêtes personnalisées plus longues et rejouables</li>
+          </ul>
+          <p class="price-note" style="margin-block-start: 0.75rem;">
+            Consultez les <a href="terms.html#subscriptions-fr">Conditions d’abonnement et de facturation</a> pour les règles complètes de renouvellement et de résiliation.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-head" data-lang="en">
+          <h2 id="faq-heading-en">Frequently Asked Questions</h2>
+          <p>Quick answers about privacy, offline AI, permissions, multiplayer, and subscriptions.</p>
+        </div>
+        <div class="section-head" data-lang="fr" lang="fr">
+          <h2 id="faq-heading-fr">Foire aux questions</h2>
+          <p>Réponses rapides sur la confidentialité, l’IA hors ligne, les autorisations, le multijoueur et les abonnements.</p>
+        </div>
+
+        <div class="accordion" data-lang="en" aria-labelledby="faq-heading-en">
+          <details>
+            <summary>Does LocaQuest require an account or internet connection?</summary>
+            <div class="faq-answer">
+              <p>No. LocaQuest is offline-first: there is no account creation, no login, and no server storing your profiles, saved quests, or sessions. Built-in quests, mini-games, and the on-device AI creator run locally.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>What happens if I deny Camera, Location, or Microphone permissions?</summary>
+            <div class="faq-answer">
+              <p>You stay in full control in iOS or Android Settings. If you decline Location, LocaQuest offers simulated movement fallback; if Camera or AR is unavailable, you can still play in 3D non-AR mode; if Microphone is off, Milo still guides you visually and via spoken audio.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>How does Milo’s voice work privately?</summary>
+            <div class="faq-answer">
+              <p>Spoken Game Master narration and voice interaction run locally on your device using on-device voice models (with the system speech synthesizer as fallback). Voice audio is processed locally and is not uploaded to StudioLabs servers.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>How do I manage, cancel, or restore LocaQuest Pro?</summary>
+            <div class="faq-answer">
+              <p>Subscriptions are billed and managed directly by Apple (App Store / Apple ID Settings) or Google (Google Play Subscriptions). You can cancel at least 24 hours before the end of a trial or billing period, and use “Restore Purchases” inside LocaQuest Settings or the Pro screen on the same store account.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>How can I delete all my local app data?</summary>
+            <div class="faq-answer">
+              <p>Open LocaQuest and go to <code>Settings → Delete local data</code> to permanently erase profiles, saved quests, sessions, and preferences from your device. Uninstalling the app also removes local data.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="accordion" data-lang="fr" lang="fr">
+          <details>
+            <summary>LocaQuest nécessite-t-il un compte ou une connexion Internet ?</summary>
+            <div class="faq-answer">
+              <p>Non. LocaQuest est conçu hors ligne par défaut : aucun compte ni connexion n’est requis, et aucun serveur ne stocke vos profils, quêtes ou parties. Les quêtes incluses, les mini-jeux et la création par IA fonctionnent localement sur l’appareil.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Que se passe-t-il si je refuse la caméra, la localisation ou le micro ?</summary>
+            <div class="faq-answer">
+              <p>Vous gardez le contrôle total dans les réglages iOS ou Android. Sans localisation, LocaQuest propose un déplacement simulé ; sans caméra ou RA, le jeu reste jouable en mode 3D ; sans micro, Milo continue de vous guider à l’écran et à la voix.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Comment fonctionne la voix de Milo en toute confidentialité ?</summary>
+            <div class="faq-answer">
+              <p>La narration et l’interaction vocale utilisent des modèles exécutés localement sur l’appareil (avec la synthèse vocale du système en secours). L’audio est traité localement et n’est jamais envoyé vers un serveur StudioLabs.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Comment gérer, résilier ou restaurer LocaQuest Pro ?</summary>
+            <div class="faq-answer">
+              <p>Les achats et abonnements sont gérés directement par Apple (réglages Apple ID) ou Google (abonnements Google Play). Vous pouvez résilier au moins 24 h avant la fin de l’essai ou de la période en cours, et utiliser « Restaurer les achats » dans les Réglages de LocaQuest.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Comment supprimer toutes mes données locales ?</summary>
+            <div class="faq-answer">
+              <p>Dans l’application, ouvrez <code>Réglages → Supprimer les données locales</code> pour effacer vos profils, quêtes enregistrées, sessions et préférences. La désinstallation de l’application supprime également les données locales.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="support" class="section">
+      <div class="container">
+        <div class="support-panel">
+          <div data-lang="en">
+            <h2>App Support &amp; Contact</h2>
+            <p>Need help with a quest, AR setup, local multiplayer, or a LocaQuest Pro purchase? Contact StudioLabs directly and we’ll respond as quickly as possible.</p>
+          </div>
+          <div data-lang="fr" lang="fr">
+            <h2>Support &amp; Contact</h2>
+            <p>Besoin d’aide pour une quête, la réalité augmentée, le multijoueur local ou un achat LocaQuest Pro ? Écrivez directement à StudioLabs.</p>
+          </div>
+
+          <div class="support-grid">
+            <div class="card">
+              <h3 data-lang="en">Direct Email Support</h3>
+              <h3 data-lang="fr" lang="fr">Support par e-mail</h3>
+              <p><a href="mailto:steed.monteiro@gmail.com">steed.monteiro@gmail.com</a></p>
+              <p class="price-note" data-lang="en">Developer: StudioLabs (Steed Monteiro)</p>
+              <p class="price-note" data-lang="fr" lang="fr">Éditeur : StudioLabs (Steed Monteiro)</p>
+            </div>
+
+            <div class="card">
+              <h3 data-lang="en">Helpful Info to Include</h3>
+              <h3 data-lang="fr" lang="fr">Informations utiles à préciser</h3>
+              <p data-lang="en">Please include your device model, iOS/Android version, LocaQuest app version, and a short description of the issue or billing question.</p>
+              <p data-lang="fr" lang="fr">Merci d’indiquer votre modèle d’appareil, votre version iOS/Android, la version de LocaQuest et une brève description du problème.</p>
+            </div>
+
+            <div class="card">
+              <h3 data-lang="en">Legal Documents</h3>
+              <h3 data-lang="fr" lang="fr">Documents légaux</h3>
+              <p>
+                <a href="privacy.html" data-lang="en">Privacy Policy (EN &amp; FR)</a>
+                <a href="privacy.html" data-lang="fr" lang="fr">Politique de confidentialité (EN &amp; FR)</a>
+              </p>
+              <p>
+                <a href="terms.html" data-lang="en">Terms of Use &amp; Subscription Terms (EN &amp; FR)</a>
+                <a href="terms.html" data-lang="fr" lang="fr">Conditions d’utilisation &amp; Abonnements (EN &amp; FR)</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 StudioLabs. LocaQuest.</p>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy / Confidentialité</a>
+        <a href="terms.html">Terms of Use / Conditions</a>
+        <a href="mailto:steed.monteiro@gmail.com">steed.monteiro@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
